@@ -1,69 +1,237 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Irtaqaa Mushaf</title>
-    <style>
-        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; padding: 20px; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; }
-        h1, h2 { color: #1B5E20; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — مصحف ارتقاء | Privacy Policy — Irtaqaa Mushaf</title>
+<meta name="description" content="Privacy Policy for Irtaqaa Mushaf (com.zakaria.quranapp).">
+<style>
+  :root {
+    --bg: #f6f1e7; --card: #fffdf7; --text: #24302a; --sub: #5d675f;
+    --accent: #1b5e20; --gold: #b7862f; --border: #e4dccb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1a12; --card: #17251a; --text: #e7ece8; --sub: #a7b3aa;
+      --accent: #66bb6a; --gold: #d4a053; --border: #2a3a2d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.8 "Segoe UI", Tahoma, "Noto Naskh Arabic", "Geeza Pro", Arial, sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { text-align: center; padding: 24px 0 8px; }
+  header h1 { margin: 0; color: var(--accent); font-size: 1.7rem; line-height: 1.4; }
+  header p { margin: 6px 0 0; color: var(--sub); }
+  nav.lang { display: flex; gap: 8px; justify-content: center; margin: 16px 0 24px; }
+  nav.lang a {
+    color: var(--accent); text-decoration: none; border: 1px solid var(--border);
+    background: var(--card); padding: 6px 16px; border-radius: 999px; font-weight: 600;
+  }
+  section.policy {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 8px 24px 24px; margin-bottom: 24px;
+  }
+  h2 { color: var(--accent); font-size: 1.35rem; margin: 24px 0 8px; }
+  h3 { color: var(--gold); font-size: 1.05rem; margin: 20px 0 4px; }
+  p, li { color: var(--text); }
+  ul { padding-inline-start: 22px; margin: 6px 0; }
+  li { margin: 4px 0; }
+  .meta { color: var(--sub); font-size: .92rem; }
+  .note {
+    border-inline-start: 4px solid var(--gold); background: rgba(183,134,47,.08);
+    padding: 10px 14px; border-radius: 8px; margin: 12px 0;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: .93rem; }
+  th, td { border: 1px solid var(--border); padding: 8px; vertical-align: top; text-align: start; }
+  th { background: rgba(27,94,32,.08); }
+  .table-wrap { overflow-x: auto; }
+  code { font-family: Consolas, monospace; font-size: .9em; direction: ltr; unicode-bidi: embed; }
+  a { color: var(--accent); }
+  footer { text-align: center; color: var(--sub); font-size: .9rem; }
+  [dir="ltr"] { text-align: left; }
+</style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p>This privacy policy applies to the <strong>Irtaqaa Mushaf</strong> app (hereby referred to as "Application") for mobile devices that was created by <strong>Irtaqaa Foundation</strong> (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".</p>
-    
-    <h2>Information Collection and Use</h2>
-    <p>The Application collects information when you download and use it. This information may include information such as:</p>
+<div class="wrap">
+  <header>
+    <h1>مصحف ارتقاء · Irtaqaa Mushaf</h1>
+    <p>سياسة الخصوصية · Privacy Policy</p>
+    <p class="meta"><code>com.zakaria.quranapp</code></p>
+  </header>
+
+  <nav class="lang">
+    <a href="#ar">العربية</a>
+    <a href="#en">English</a>
+  </nav>
+
+  <!-- ═══════════════════════════ العربية ═══════════════════════════ -->
+  <section class="policy" id="ar" lang="ar" dir="rtl">
+    <h2>سياسة الخصوصية</h2>
+    <p class="meta">تاريخ السريان: 2 دجنبر 2026</p>
+
+    <p>تشرح هذه السياسة كيف يتعامل تطبيق «مصحف ارتقاء» (<code>com.zakaria.quranapp</code>) مع بياناتك. التطبيق مصمَّم ليعمل محلياً على جهازك قدر الإمكان، ولا يتطلب إنشاء حساب.</p>
+
+    <div class="note"><strong>باختصار:</strong> لا إعلانات، لا أدوات تتبّع أو تحليلات، لا حسابات، ولا بيع أو مشاركة لبياناتك. موقعك يُستعمل فقط لحساب مواقيت الصلاة واتجاه القبلة.</div>
+
+    <h3>1. البيانات التي لا نجمعها</h3>
     <ul>
-        <li>Your device's Internet Protocol address (e.g. IP address)</li>
-        <li>The pages of the Application that you visit, the time and date of your visit, the time spent on those pages</li>
-        <li>The time spent on the Application</li>
-        <li>The operating system you use on your mobile device</li>
+      <li>لا نجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك، ولا يوجد تسجيل دخول.</li>
+      <li>لا يحتوي التطبيق على إعلانات ولا على أي حزمة إعلانية (SDK)، ولا يستعمل معرّف الإعلانات.</li>
+      <li>لا يحتوي على أدوات تحليلات أو تتبّع أو تقارير أعطال من أطراف ثالثة.</li>
+      <li>لا نملك خوادم خاصة بنا تُرسَل إليها بياناتك.</li>
     </ul>
-    
-    <p>The Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:</p>
+
+    <h3>2. الموقع الجغرافي</h3>
+    <p>يطلب التطبيق إذن الموقع (الدقيق/التقريبي) <strong>أثناء استخدامه فقط</strong>، ولا يصل إلى موقعك في الخلفية. يُستعمل الموقع من أجل:</p>
     <ul>
-        <li><strong>Geolocation Services:</strong> The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services (like accurate prayer times and Qibla direction).</li>
-        <li><strong>Analytics and Improvements:</strong> Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.</li>
+      <li><strong>مواقيت الصلاة:</strong> داخل المغرب تُحدَّد أقرب مدينة على جهازك، ثم يُطلب جدول تلك المدينة بالاسم فقط (مثل «settat») من موقع <code>prayertimes.ma</code>، أو من <code>assabah.ma</code> عند تعذّره، أو من <code>habous.gov.ma</code>. لا تُرسَل إحداثياتك إلى هذه المواقع. خارج المغرب تُرسَل الإحداثيات إلى خدمة <code>api.aladhan.com</code> لحساب المواقيت.</li>
+      <li><strong>اسم المدينة:</strong> قد تُستعمل خدمة تحويل الإحداثيات إلى اسم مدينة المدمجة في نظام أندرويد، والتي يقدّمها مزوّد خدمات الجهاز (مثل Google).</li>
+      <li><strong>اتجاه القبلة:</strong> يُحسب على جهازك من موقعك ومستشعر البوصلة، دون أي إرسال.</li>
     </ul>
-    
-    <p>For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information, including but not limited to Location. The information that the Service Provider request will be retained by them and used as described in this privacy policy.</p>
-    
-    <h2>Third Party Access</h2>
-    <p>Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.</p>
-    <p>Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:</p>
+    <p>يُحفَظ آخر موقع ومدينة على جهازك فقط. يمكنك رفض الإذن واختيار المدينة يدوياً.</p>
+
+    <h3>3. البيانات المحفوظة على جهازك</h3>
+    <p>تُحفَظ البيانات التالية محلياً فقط، ولا تغادر جهازك:</p>
     <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank">Google Play Services</a></li>
+      <li>الإعدادات والتفضيلات (الرواية، المظهر، المدينة، المؤذن، التنبيهات).</li>
+      <li>التقدّم في القراءة والختمة والإحصائيات وجلسات وضع الخشوع والتسبيح.</li>
+      <li>نسخة مؤقتة من جداول مواقيت الصلاة وإمساكية رمضان للعمل دون اتصال.</li>
+      <li>الملفات التي تختار تنزيلها (التلاوات الصوتية، ملف المصحف).</li>
     </ul>
-    
-    <p>The Service Provider may disclose User Provided and Automatically Collected Information:</p>
+    <p>تُحذف كل هذه البيانات عند حذف التطبيق أو مسح بياناته من إعدادات الجهاز.</p>
+
+    <h3>4. الاتصال بالإنترنت</h3>
+    <p>يتصل التطبيق بالخدمات التالية لجلب المحتوى فقط. كأي اتصال بالإنترنت، تتلقى هذه الخدمات عنوان IP الخاص بك ومعلومات تقنية عادية عن الطلب، وتخضع لسياسات الخصوصية الخاصة بها:</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>الخدمة</th><th>الغرض</th><th>ما يُرسَل</th></tr>
+      <tr><td><code>prayertimes.ma</code>، <code>assabah.ma</code>، <code>habous.gov.ma</code></td><td>مواقيت الصلاة وإمساكية رمضان في المغرب</td><td>اسم المدينة فقط</td></tr>
+      <tr><td><code>api.aladhan.com</code></td><td>مواقيت الصلاة خارج المغرب</td><td>الإحداثيات والتاريخ</td></tr>
+      <tr><td><code>cdn.aladhan.com</code></td><td>أصوات الأذان</td><td>لا شيء شخصي</td></tr>
+      <tr><td><code>mp3quran.net</code></td><td>تشغيل وتنزيل التلاوات</td><td>لا شيء شخصي</td></tr>
+      <tr><td><code>github.com</code></td><td>تنزيل ملف المصحف عند طلبك</td><td>لا شيء شخصي</td></tr>
+      <tr><td><code>lottie.host</code></td><td>رسوم متحركة في شاشة البدء</td><td>لا شيء شخصي</td></tr>
+      <tr><td><code>play.google.com</code></td><td>التحقق من توفر تحديث للتطبيق</td><td>لا شيء شخصي</td></tr>
+    </table>
+    </div>
+
+    <h3>5. وضع الخشوع و«عدم الإزعاج»</h3>
+    <p>عند تفعيل وضع الخشوع، يمكنك اختيارياً منح التطبيق إذن الوصول إلى «عدم الإزعاج». يرشدك التطبيق إلى شاشة الإعدادات المناسبة في أندرويد، لكن المنح يتم من طرفك فقط. يُستعمل هذا الإذن لتفعيل «عدم الإزعاج» أثناء جلسة القراءة، ثم استعادة وضعك السابق عند الخروج، ولضمان سماع الأذان. لا يقرأ التطبيق إشعاراتك ولا محتواها. يمكنك أيضاً المتابعة بوضع «القراءة الهادئة» دون أي إذن.</p>
+
+    <h3>6. الأذونات الأخرى في أندرويد</h3>
     <ul>
-        <li>as required by law, such as to comply with a subpoena, or similar legal process;</li>
-        <li>when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;</li>
-        <li>with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.</li>
+      <li><strong>الإشعارات والمنبّهات الدقيقة:</strong> للأذان والتذكير قبل الصلاة وتذكير الأذكار وسورة الكهف.</li>
+      <li><strong>الإشعار بملء الشاشة، والعرض فوق التطبيقات، وإظهار الأذان فوق شاشة القفل:</strong> لعرض شاشة الأذان في وقتها.</li>
+      <li><strong>التشغيل عند إعادة تشغيل الجهاز:</strong> لإعادة جدولة تنبيهات الأذان فقط.</li>
+      <li><strong>خدمة في المقدّمة وتشغيل الصوت في الخلفية ومنع السكون:</strong> لتشغيل الأذان والتلاوة دون انقطاع.</li>
+      <li><strong>استثناء تحسين البطارية (اختياري):</strong> لضمان دقة توقيت الأذان.</li>
+      <li><strong>البلوتوث:</strong> لا يستعمله التطبيق للبحث عن الأجهزة القريبة ولا لجمع أي معلومات عنها.</li>
+      <li><strong>البوصلة ومستشعر الحركة:</strong> لتحديد اتجاه القبلة على الجهاز فقط.</li>
     </ul>
-    
-    <h2>Opt-Out Rights</h2>
-    <p>You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.</p>
-    
-    <h2>Data Retention Policy</h2>
-    <p>The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at <strong>zakariajamilpro@gmail.com</strong> and they will respond in a reasonable time.</p>
-    
-    <h2>Children</h2>
-    <p>The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.</p>
-    
-    <h2>Security</h2>
-    <p>The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.</p>
-    
-    <h2>Changes</h2>
-    <p>This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.</p>
-    <p>This privacy policy is effective as of 2026-03-12.</p>
-    
-    <h2>Your Consent</h2>
-    <p>By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.</p>
-    
-    <h2>Contact Us</h2>
-    <p>If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at <strong>zakariajamilpro@gmail.com</strong>. </p>
+    <p>يمكنك سحب أي إذن في أي وقت من إعدادات أندرويد.</p>
+
+    <h3>7. مشاركة البيانات</h3>
+    <p>لا نبيع بياناتك ولا نشاركها مع أي طرف لأغراض إعلانية أو تسويقية. لا تخرج أي بيانات من جهازك إلا الطلبات المذكورة في الفقرة 4.</p>
+
+    <h3>8. الأطفال</h3>
+    <p>التطبيق مناسب لجميع الأعمار، ولا يجمع عن قصد أي بيانات شخصية من الأطفال أو من غيرهم.</p>
+
+    <h3>9. الأمان</h3>
+    <p>تتم الاتصالات بالخدمات الخارجية عبر HTTPS متى أتاحته تلك الخدمات، وتبقى بياناتك المحلية ضمن مساحة التطبيق المحمية في نظام أندرويد.</p>
+
+    <h3>10. التغييرات على هذه السياسة</h3>
+    <p>قد نحدّث هذه السياسة عند تغيّر وظائف التطبيق. يُنشَر أي تحديث في هذه الصفحة مع تعديل تاريخ السريان.</p>
+
+    <h3>11. التواصل</h3>
+    <p>لأي سؤال عن الخصوصية: <a href="mailto:zakariajamilpro@gmail.com">zakariajamilpro@gmail.com</a></p>
+  </section>
+
+  <!-- ═══════════════════════════ English ═══════════════════════════ -->
+  <section class="policy" id="en" lang="en" dir="ltr">
+    <h2>Privacy Policy</h2>
+    <p class="meta">Effective date: December 2, 2026</p>
+
+    <p>This policy explains how <strong>Irtaqaa Mushaf</strong> (<code>com.zakaria.quranapp</code>) handles your data. The app is designed to work locally on your device as much as possible, and it does not require an account.</p>
+
+    <div class="note"><strong>In short:</strong> no ads, no tracking or analytics, no accounts, and your data is never sold or shared. Your location is used only to calculate prayer times and the Qibla direction.</div>
+
+    <h3>1. Data we do not collect</h3>
+    <ul>
+      <li>We do not collect your name, email address or phone number, and there is no sign-in.</li>
+      <li>The app contains no ads and no advertising SDK, and it does not use the Advertising ID.</li>
+      <li>It contains no third-party analytics, tracking or crash-reporting tools.</li>
+      <li>We operate no servers of our own that receive your data.</li>
+    </ul>
+
+    <h3>2. Location</h3>
+    <p>The app asks for location permission (precise/approximate) <strong>while in use only</strong>. It never accesses your location in the background. Location is used for:</p>
+    <ul>
+      <li><strong>Prayer times:</strong> in Morocco, the nearest city is determined on your device. The app then requests only that city's schedule by name (e.g. “settat”) from <code>prayertimes.ma</code>, from <code>assabah.ma</code> when that is unavailable, or from <code>habous.gov.ma</code>. Your coordinates are not sent to these sites. Outside Morocco, your coordinates are sent to <code>api.aladhan.com</code> to calculate prayer times.</li>
+      <li><strong>City name:</strong> Android's built-in geocoding service, provided by your device's service provider (e.g. Google), may be used to turn coordinates into a city name.</li>
+      <li><strong>Qibla direction:</strong> calculated on your device from your location and the compass sensor. Nothing is sent.</li>
+    </ul>
+    <p>Your last location and city are stored on your device only. You can deny the permission and choose your city manually.</p>
+
+    <h3>3. Data stored on your device</h3>
+    <p>The following data is stored locally and never leaves your device:</p>
+    <ul>
+      <li>Settings and preferences (riwayah, theme, city, muezzin, reminders).</li>
+      <li>Reading and Khatmah progress, statistics, Khushu (focus) sessions and Tasbih counts.</li>
+      <li>A cached copy of prayer-time schedules and the Ramadan Imsakiya, for offline use.</li>
+      <li>Files you choose to download (audio recitations, the Mushaf file).</li>
+    </ul>
+    <p>All of this data is deleted when you uninstall the app or clear its data in your device settings.</p>
+
+    <h3>4. Internet connections</h3>
+    <p>The app connects to the following services only to fetch content. Like any internet request, these services receive your IP address and standard technical request information, and their own privacy policies apply:</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>Service</th><th>Purpose</th><th>What is sent</th></tr>
+      <tr><td><code>prayertimes.ma</code>, <code>assabah.ma</code>, <code>habous.gov.ma</code></td><td>Prayer times and Ramadan Imsakiya in Morocco</td><td>City name only</td></tr>
+      <tr><td><code>api.aladhan.com</code></td><td>Prayer times outside Morocco</td><td>Coordinates and date</td></tr>
+      <tr><td><code>cdn.aladhan.com</code></td><td>Adhan audio</td><td>Nothing personal</td></tr>
+      <tr><td><code>mp3quran.net</code></td><td>Streaming and downloading recitations</td><td>Nothing personal</td></tr>
+      <tr><td><code>github.com</code></td><td>Downloading the Mushaf file at your request</td><td>Nothing personal</td></tr>
+      <tr><td><code>lottie.host</code></td><td>Splash-screen animation</td><td>Nothing personal</td></tr>
+      <tr><td><code>play.google.com</code></td><td>Checking whether an app update is available</td><td>Nothing personal</td></tr>
+    </table>
+    </div>
+
+    <h3>5. Khushu (focus) mode and Do Not Disturb</h3>
+    <p>When you start Khushu mode, you can optionally grant the app Do Not Disturb access. The app guides you to the right Android settings screen, but only you can grant the access. It is used to turn on Do Not Disturb during your reading session and restore your previous setting when you exit, and to make sure the Adhan can be heard. The app never reads your notifications or their content. You can also continue in “quiet reading” mode without any permission.</p>
+
+    <h3>6. Other Android permissions</h3>
+    <ul>
+      <li><strong>Notifications and exact alarms:</strong> for the Adhan, pre-prayer reminders, and Adhkar and Surah Al-Kahf reminders.</li>
+      <li><strong>Full-screen intent, display over other apps, and showing over the lock screen:</strong> to show the Adhan screen on time.</li>
+      <li><strong>Run at startup:</strong> only to reschedule Adhan alarms after a reboot.</li>
+      <li><strong>Foreground service, background audio and wake lock:</strong> to play the Adhan and recitations without interruption.</li>
+      <li><strong>Battery optimization exemption (optional):</strong> to keep Adhan timing accurate.</li>
+      <li><strong>Bluetooth:</strong> the app does not use it to scan for nearby devices or collect any information about them.</li>
+      <li><strong>Compass and motion sensors:</strong> to find the Qibla direction, on your device only.</li>
+    </ul>
+    <p>You can revoke any permission at any time in Android settings.</p>
+
+    <h3>7. Data sharing</h3>
+    <p>We do not sell your data or share it with anyone for advertising or marketing. No data leaves your device except the requests listed in section 4.</p>
+
+    <h3>8. Children</h3>
+    <p>The app is suitable for all ages and does not knowingly collect personal data from children or anyone else.</p>
+
+    <h3>9. Security</h3>
+    <p>Connections to external services use HTTPS wherever those services support it, and your local data stays in the app's protected Android storage.</p>
+
+    <h3>10. Changes to this policy</h3>
+    <p>We may update this policy when the app's features change. Any update will be posted on this page with a new effective date.</p>
+
+    <h3>11. Contact</h3>
+    <p>For any privacy question: <a href="mailto:zakariajamilpro@gmail.com">zakariajamilpro@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 مصحف ارتقاء · Irtaqaa Mushaf</footer>
+</div>
 </body>
 </html>
