@@ -231,7 +231,11 @@
     <p>For any privacy question: <a href="mailto:zakariajamilpro@gmail.com">zakariajamilpro@gmail.com</a></p>
   </section>
 
-  <footer>© 2026 مصحف ارتقاء · Irtaqaa Mushaf</footer>
+<footer>© <span id="yr">2026</span> مصحف ارتقاء · Irtaqaa Mushaf</footer>
+  <script>
+    const y = new Date().getFullYear();
+    if (y > 2026) document.getElementById('yr').textContent = `2026–${y}`;
+  </script>
 </div>
 </body>
 </html>
